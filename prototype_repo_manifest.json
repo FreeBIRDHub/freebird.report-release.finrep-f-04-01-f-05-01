@@ -1,0 +1,238 @@
+{
+  "schema_version": 2,
+  "smcubes_standard": "2.0",
+  "dependency_resolution": "recursive",
+  "root_module_id": "freebird.report-release.finrep-f-04-01-f-05-01",
+  "publication_release": "v1.3.0",
+  "reports": [
+    "F_04.01",
+    "F_05.01"
+  ],
+  "modules": [
+    {
+      "module_id": "freebird.report-release.finrep-f-04-01-f-05-01",
+      "path": ".",
+      "version": "v1.3.0"
+    },
+    {
+      "module_id": "freebird.configuration.finrep",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "7b55e5d63ac14964b06e3743455549f8d2fe63a0",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.configuration.finrep"
+      }
+    },
+    {
+      "module_id": "freebird.generated-python.derivations",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "01efb27f8f4ba2776d31f9c2b621ac56510ad18b",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.generated-python.derivations"
+      }
+    },
+    {
+      "module_id": "freebird.input-extensions.finrep",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "ce9264094dbd33525a51aaa72051cbd0fee92712",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.input-extensions.finrep"
+      }
+    },
+    {
+      "module_id": "freebird.input-layer.eil",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "9955487417880ef1da692513277766745580d6d6",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.input-layer.eil"
+      }
+    },
+    {
+      "module_id": "freebird.manual-derivations.shared",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "933422d2740e2cf401d4c70d635e9f541ef8a5fe",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.manual-derivations.shared"
+      }
+    },
+    {
+      "module_id": "freebird.non-reference-definition-extensions.finrep",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "f1ed2f04bef792abb462d9fa4409cccea58ddeb1",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.non-reference-definition-extensions.finrep"
+      }
+    },
+    {
+      "module_id": "freebird.non-reference-definitions.finrep",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "54f17d873d78708da25fa502b3e9ff099b66b591",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.non-reference-definitions.finrep"
+      }
+    },
+    {
+      "module_id": "freebird.reference-definition-extensions.finrep",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "d54161d14a9075d4d4bd3f6b1a7913965bc7f19b",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definition-extensions.finrep"
+      }
+    },
+    {
+      "module_id": "freebird.reference-definition-extensions.shared",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "36716f8864a920074fe603e302552fb113d79745",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definition-extensions.shared"
+      }
+    },
+    {
+      "module_id": "freebird.reference-definitions.shared",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "7dff279229ecbe84f5ff60ba61ce6ea1a0a47d92",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definitions.shared"
+      }
+    },
+    {
+      "module_id": "freebird.reference-output-layer.f-04-01",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "3b33d6a39e0dc625889a713a96cea0392b3b39c1",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-output-layer.f-04-01"
+      }
+    },
+    {
+      "module_id": "freebird.reference-output-layer.f-05-01",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "c2eaa3504c2867db11f08438f42b5bce4148ef1b",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-output-layer.f-05-01"
+      }
+    },
+    {
+      "module_id": "freebird.report-template.f-04-01",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "a11e246053777a4e7103651c5ca5feee3d9063db",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.report-template.f-04-01"
+      }
+    },
+    {
+      "module_id": "freebird.report-template.f-05-01",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "5ce96bcaee41c3866d16f8e6618fbfb219415fab",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.report-template.f-05-01"
+      }
+    },
+    {
+      "module_id": "freebird.semantic-integration-extensions.finrep",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "d1b28a96155996896b0da1cc5d088c3a1698e190",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integration-extensions.finrep"
+      }
+    },
+    {
+      "module_id": "freebird.semantic-integrations.f-04-01",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "35898e6da8bf6e04e37ff9f994032e92efd62725",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integrations.f-04-01"
+      }
+    },
+    {
+      "module_id": "freebird.semantic-integrations.f-05-01",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "33861e3989140c39e446a93704027a0d7e91a4fb",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integrations.f-05-01"
+      }
+    },
+    {
+      "module_id": "freebird.semantic-integrations.shared",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "68663eaaaae8fe882d0de9e47281322212a209c9",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integrations.shared"
+      }
+    },
+    {
+      "module_id": "freebird.transformations.f-04-01",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "f04607eaf6b17ab1bf2c1f38488f9a337d21061d",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.transformations.f-04-01"
+      }
+    },
+    {
+      "module_id": "freebird.transformations.f-05-01",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "e6c1b73140ad07dda5d2e21a4a3684333a738816",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.transformations.f-05-01"
+      }
+    },
+    {
+      "module_id": "freebird.configuration-extensions.finrep",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "99104002897c89077a9d043aa860993950130ff8",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.configuration-extensions.finrep"
+      }
+    },
+    {
+      "module_id": "freebird.manual-derivation-extensions.f-04-01-f-05-01",
+      "version": "v1.3.0",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "de7f5d7fb52b68e34a827140ad99f46455cd51b4",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.manual-derivation-extensions.f-04-01-f-05-01"
+      }
+    }
+  ]
+}
